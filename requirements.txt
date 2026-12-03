@@ -1,0 +1,5 @@
+streamlit
+PyMuPDF
+audio-recorder-streamlit
+edge-tts
+groq
